@@ -1,0 +1,96 @@
+{
+  "rooms": {
+    "east": {
+      "type": [
+        "walk",
+        "wheel"
+      ],
+      "starts": "E"
+    },
+    "west": {
+      "type": [
+        "walk",
+        "wheel"
+      ],
+      "starts": "W"
+    },
+    "hall": {
+      "type": [
+        "walk"
+      ],
+      "starts": "H"
+    }
+  },
+  "paths": {
+    "p1": {
+      "from": "E",
+      "to": "X",
+      "door": "D1",
+      "access": [
+        "walk",
+        "wheel"
+      ]
+    },
+    "p2": {
+      "from": "E",
+      "to": "Y",
+      "door": "D2",
+      "access": [
+        "walk"
+      ]
+    },
+    "p3": {
+      "from": "W",
+      "to": "X",
+      "door": "D3",
+      "access": [
+        "walk",
+        "wheel"
+      ]
+    },
+    "p4": {
+      "from": "H",
+      "to": "Y",
+      "door": "D4",
+      "access": [
+        "walk"
+      ]
+    },
+    "p5": {
+      "from": "X",
+      "to": "out",
+      "door": "D5",
+      "access": [
+        "walk",
+        "wheel"
+      ]
+    },
+    "p6": {
+      "from": "Y",
+      "to": "out",
+      "door": "D6",
+      "access": [
+        "walk"
+      ]
+    }
+  },
+  "groups": {
+    "G1": [
+      "D1",
+      "D3"
+    ],
+    "G2": [
+      "D2",
+      "D4"
+    ],
+    "G3": [
+      "D5"
+    ]
+  },
+  "device_channels": [
+    "panel",
+    "reviewer",
+    "site",
+    "venue"
+  ]
+}
